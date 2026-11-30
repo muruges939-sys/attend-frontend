@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c3a">
+  <title>Sign in | Student Attendance System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="login-layout">
+    <section class="login-story">
+      <a class="brand login-brand" href="index.html">
+        <span class="brand-mark"><i data-lucide="graduation-cap"></i></span>
+        <span class="brand-copy"><strong>Student Attendance</strong><small>MANAGEMENT SYSTEM</small></span>
+      </a>
+      <div class="story-copy">
+        <span class="eyebrow light-eyebrow">A BETTER WAY TO STAY ON TRACK</span>
+        <h1>Your campus day,<br>in perfect sync.</h1>
+        <p>One simple space to manage attendance, stay informed, and keep moving forward.</p>
+        <div class="story-points">
+          <div><span class="story-icon"><i data-lucide="calendar-check-2"></i></span><span><strong>Attendance made simple</strong><small>Your daily record, always within reach.</small></span></div>
+          <div><span class="story-icon"><i data-lucide="bell-ring"></i></span><span><strong>Stay up to date</strong><small>Important updates in one place.</small></span></div>
+        </div>
+      </div>
+      <div class="story-footer">Student Attendance Management System <span>·</span> Secure campus access</div>
+    </section>
+    <section class="login-side">
+      <div class="card">
+        <span class="eyebrow">WELCOME BACK</span>
+        <h2>Sign in to your account</h2>
+        <p class="login-intro">Choose your portal to continue.</p>
+        <div class="tabs" role="tablist" aria-label="Choose account type">
+          <button id="tab-student" class="tab active" type="button" role="tab" aria-selected="true">Student</button>
+          <button id="tab-staff" class="tab" type="button" role="tab" aria-selected="false">Admin / Faculty</button>
+        </div>
+
+        <div id="student-box">
+          <label for="email">College email</label>
+          <input id="email" type="email" placeholder="you@college.edu" autocomplete="username">
+          <button id="student-login" type="button">Continue as student <i data-lucide="arrow-right"></i></button>
+          <p class="hint">Demo student: <strong>manju@gmail.com</strong></p>
+        </div>
+
+        <div id="staff-box" class="hidden">
+          <label for="username">Username</label>
+          <input id="username" type="text" autocomplete="username">
+          <label for="password">Password</label>
+          <input id="password" type="password" autocomplete="current-password">
+          <button id="staff-login" type="button">Sign in <i data-lucide="arrow-right"></i></button>
+          <p class="hint">Admin: <strong>admin / Admin@123</strong><br>Faculty: <strong>priya / priya@123</strong></p>
+        </div>
+
+        <p id="message" class="message" aria-live="polite"></p>
+        <div class="login-security"><i data-lucide="lock-keyhole"></i><span>Your sign-in is protected and secure.</span></div>
+      </div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
